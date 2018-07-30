@@ -36,6 +36,8 @@
 </p>
 13. Here you can either create a name for your spreadsheet, and have IFTTT create a new sheet after your first trigger, or name it a sheet you’ve already created to have it add to a sheet already on your drive. We’ll make sure it goes to the right folder after the next couple of steps.
 
+
+
 14. This part looks complicated, and it is, but all you have to do is copy and paste. All this script below is saying is, “When I use this trigger phrase with Alexa, send the date and time to Google Sheets, parse it, and when I trigger Alexa to clock me out take that parsed information and send it to Initial State.”
 <p align="center">
 <img width="60%" alt="trackworkifttt9" src="https://user-images.githubusercontent.com/10930201/43421462-721f1bfa-940c-11e8-81b1-f5348f288b86.png">
