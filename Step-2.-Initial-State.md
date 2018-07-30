@@ -1,13 +1,15 @@
-**Sign Up**
+## Sign Up
 
 Signing up for Initial State is easy! Just go to initialstate.com/register to create your account. Type in your email, password, click register and you’re done!
 
 You can watch this video if you’d like a walk through of how to sign up:
 
-[https://www.youtube.com/watch?v=wUAxp7WHM7w]
+[![Sign Up](https://img.youtube.com/vi/wUAxp7WHM7w/0.jpg)](https://www.youtube.com/watch?v=wUAxp7WHM7w)
 
 
-**Create a home for your punch card data**
+
+
+## Create a home for your punch card data
 
 This is where you’ll create a location for your data to post.
 
