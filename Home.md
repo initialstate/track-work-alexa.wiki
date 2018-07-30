@@ -19,3 +19,5 @@ We’re going to set up an IFTTT recipe that uses Alexa to send your clock in da
 1. An Initial State Account
 1. An IFTTT Account
 1. A Gmail account for Google Sheets
+
+[Step 1: Amazon Echo >>](Step-1.-Amazon-Echo)
