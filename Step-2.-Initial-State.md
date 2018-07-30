@@ -13,7 +13,8 @@ You can watch this video if you’d like a walk through of how to sign up:
 
 This is where you’ll create a location for your data to post.
 
-Click the cloud icon in the top right of your bucket menu to create a new https bucket.
+1. Click the cloud icon in the top right of your bucket menu to create a new https bucket.
 
 ![trackworkjamie-example-key-covered](https://user-images.githubusercontent.com/10930201/43418196-d9ed123c-9402-11e8-8b82-fc8dd8b22b76.jpg)
 
+2. You can name your bucket anything you wish. Mine is named “Clocking In and Out.” You can also go through this process multiple times for different clients. For instance, you could make a bucket named, “Initial State Punch Card” if you were tracking hourly work for Initial State, and make another one called, “Amazon Punch Card” if you were doing tracking hours for Amazon.
