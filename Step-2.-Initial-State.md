@@ -18,6 +18,9 @@ This is where you’ll create a location for your data to post.
 ![trackworkjamie-example-key-covered](https://user-images.githubusercontent.com/10930201/43418196-d9ed123c-9402-11e8-8b82-fc8dd8b22b76.jpg)
 
 2. You can name your bucket anything you wish. Mine is named “Clocking In and Out.” You can also go through this process multiple times for different clients. For instance, you could make a bucket named, “Initial State Punch Card” if you were tracking hourly work for Initial State, and make another one called, “Amazon Punch Card” if you were doing tracking hours for Amazon.
+<p align="center">
+<img width="30%" alt="trackworkclockingin" src="https://user-images.githubusercontent.com/10930201/43420694-39bc5e96-940a-11e8-8a07-4d3aadfccc19.png">
+</p>
 
 3. Click Configure Endpoint Keys
 
