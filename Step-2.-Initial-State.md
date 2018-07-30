@@ -1,0 +1,17 @@
+**Sign Up**
+
+Signing up for Initial State is easy! Just go to initialstate.com/register to create your account. Type in your email, password, click register and you’re done!
+
+You can watch this video if you’d like a walk through of how to sign up:
+
+[https://www.youtube.com/watch?v=wUAxp7WHM7w]
+
+
+**Create a home for your punch card data**
+
+This is where you’ll create a location for your data to post.
+
+Click the cloud icon in the top right of your bucket menu to create a new https bucket.
+
+![trackworkjamie-example-key-covered](https://user-images.githubusercontent.com/10930201/43418196-d9ed123c-9402-11e8-8b82-fc8dd8b22b76.jpg)
+
