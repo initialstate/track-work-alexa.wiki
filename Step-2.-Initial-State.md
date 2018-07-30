@@ -18,3 +18,15 @@ This is where you’ll create a location for your data to post.
 ![trackworkjamie-example-key-covered](https://user-images.githubusercontent.com/10930201/43418196-d9ed123c-9402-11e8-8b82-fc8dd8b22b76.jpg)
 
 2. You can name your bucket anything you wish. Mine is named “Clocking In and Out.” You can also go through this process multiple times for different clients. For instance, you could make a bucket named, “Initial State Punch Card” if you were tracking hourly work for Initial State, and make another one called, “Amazon Punch Card” if you were doing tracking hours for Amazon.
+
+3. Click Configure Endpoint Keys
+
+4. Optionally, to make it easier to recognize my API endpoint key, I changed my bucket key to Punchcard.
+
+5. Below that, you can change your access key if you wish. Using whichever one pops up is fine.
+
+6. Click create
+
+Once you’ve gone through those steps, you’ll see you’ve created a new bucket ready to fill up with some data. Next you’ll set up your IFTTT accounts and get your Echo to fill that bucket up!
+
+[<< **Step 1**: Amazon Echo](Step-1.-Amazon-Echo) - [**Step 3**: IFTTT >>](Step-3.-IFTTT)
