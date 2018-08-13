@@ -65,7 +65,7 @@ Paste this into the formatted row box:
 
 16. Click Create Action
 
-**THESE NEXT STEPS ARE IMPORTANT!!!!! **
+**THESE NEXT STEPS ARE IMPORTANT!!!!!**
 
 17. That was painless enough, so let’s do all of that over again. Every step will be exactly the same EXCEPT you will name your Alexa trigger phrase something like, “clock me out.” Technically, you could do this process once and name your trigger phrase something like, “Initial State Project.” However, I think having the separate phrases send data to the same sheet helps me organize my information a little better. This way when I say, “clock me in,” Alexa creates a row of when I’ve clocked in, and then when I say, “clock me out,” it will create another row for when I’ve clocked out. Once your clock in and clock out times have been received, Google Sheets will parse the data, calculate how long you worked, and send it to your dashboard!
 
